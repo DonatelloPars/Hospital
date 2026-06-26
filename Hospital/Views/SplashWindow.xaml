@@ -1,0 +1,59 @@
+﻿<Window x:Class="Hospital.Views.SplashWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Width="520"
+        Height="320"
+        AllowsTransparency="True"
+        Background="Transparent">
+
+    <Border CornerRadius="16"
+            Background="White"
+            ClipToBounds="True">
+
+        <Grid>
+
+            <!-- 📸 ФОН -->
+            <Image Source="/hospitalLoad.jpg"
+                   Stretch="UniformToFill"/>
+
+            <!-- 🌑 ТЁМНОЕ ЗАТЕМНЕНИЕ -->
+            <Grid Background="#99000000"/>
+
+            <!-- 💎 КОНТЕНТ -->
+            <StackPanel VerticalAlignment="Center"
+                        HorizontalAlignment="Center"
+                        Width="300">
+
+                <!-- 🏥 НАЗВАНИЕ -->
+                <TextBlock Text="ГБУЗ Северская ЦРБ"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           TextAlignment="Center"
+                           Margin="0 0 0 10"/>
+
+                <!-- ⏳ ТЕКСТ -->
+                <TextBlock Text="Загрузка..."
+                           Foreground="#E5E7EB"
+                           FontSize="13"
+                           TextAlignment="Center"
+                           Margin="0 0 0 15"/>
+
+                <!-- 📊 ПРОГРЕСС БАР -->
+                <Border Background="#1F2937"
+                        CornerRadius="6"
+                        Height="10">
+
+                    <ProgressBar IsIndeterminate="True"
+                                 Height="10"
+                                 Background="Transparent"/>
+                </Border>
+
+            </StackPanel>
+
+        </Grid>
+    </Border>
+</Window>
